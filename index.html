@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyLink Home — Direct-to-Phone Internet</title>
+  <meta name="description" content="SkyLink Home internet packages and direct-to-phone connectivity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">SkyLink <span>Home</span></a>
+    <button class="menu" aria-label="Open menu">☰</button>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#packages">Packages</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="satellite">🛰️</div>
+      <p class="eyebrow">DIRECT-TO-PHONE INTERNET</p>
+      <h1>SkyLink <span>Home</span></h1>
+      <p class="tagline">High-speed internet. Works on your smart phone, anywhere.</p>
+      <a class="cta" href="#packages">View Packages <span>↓</span></a>
+    </section>
+
+    <section class="stats" aria-label="Service statistics">
+      <div class="stat-card">
+        <strong>12,450</strong>
+        <span>Connected Devices</span>
+      </div>
+      <div class="stat-card">
+        <strong>99.9%</strong>
+        <span>Uptime</span>
+      </div>
+      <div class="stat-card">
+        <strong>150+</strong>
+        <span>Countries</span>
+      </div>
+    </section>
+
+    <section class="about card" id="about">
+      <h2>The direct-to-phone service</h2>
+      <p>
+        Stay connected with simple, affordable internet packages designed for
+        phones and everyday browsing. This demo site is a fictional template
+        and is not affiliated with Starlink or SpaceX.
+      </p>
+    </section>
+
+    <section class="packages" id="packages">
+      <div class="section-heading">
+        <p class="eyebrow">CHOOSE YOUR PLAN</p>
+        <h2>Internet Packages</h2>
+      </div>
+
+      <div class="package-grid">
+        <article class="package card">
+          <div class="package-icon">📡</div>
+          <h3>15GB <small>For 7 days</small></h3>
+          <ul>
+            <li>15GB Data</li>
+            <li>7 Days Validity</li>
+            <li>Standard Speed</li>
+          </ul>
+          <button class="buy" data-plan="15GB for 7 days" data-price="KSh 100">
+            KSh 100 <span>🛒</span>
+          </button>
+        </article>
+
+        <article class="package card featured">
+          <div class="badge">POPULAR</div>
+          <div class="package-icon">🛰️</div>
+          <h3>35GB <small>For 14 days</small></h3>
+          <ul>
+            <li>35GB Data</li>
+            <li>14 Days Validity</li>
+            <li>Ultra Speed</li>
+            <li>Gaming Priority</li>
+          </ul>
+          <button class="buy" data-plan="35GB for 14 days" data-price="KSh 215">
+            KSh 215 <span>🛒</span>
+          </button>
+        </article>
+
+        <article class="package card">
+          <div class="package-icon">⚡</div>
+          <h3>75GB <small>For 30 days</small></h3>
+          <ul>
+            <li>75GB Data</li>
+            <li>30 Days Validity</li>
+            <li>High Speed</li>
+            <li>Priority Support</li>
+          </ul>
+          <button class="buy" data-plan="75GB for 30 days" data-price="KSh 450">
+            KSh 450 <span>🛒</span>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <section class="how card">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div><b>01</b><span>Choose a package</span></div>
+        <div><b>02</b><span>Tap the buy button</span></div>
+        <div><b>03</b><span>Follow the payment instructions</span></div>
+      </div>
+    </section>
+
+    <section class="contact card" id="contact">
+      <h2>Need help?</h2>
+      <p>Contact our support team for package and activation information.</p>
+      <a class="contact-btn" href="https://wa.me/254700000000" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 SkyLink Home. Demo website template.</p>
+    <p>Not affiliated with Starlink or SpaceX.</p>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="close" aria-label="Close">×</button>
+      <h2 id="modal-title">Package</h2>
+      <p id="modal-price"></p>
+      <p class="note">This is a demo purchase button. Connect it to your preferred payment system before accepting real payments.</p>
+      <a class="contact-btn" href="#contact" id="continue">Continue</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
